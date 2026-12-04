@@ -1,4 +1,4 @@
-/* 포셀 랜딩. 값은 디자인/tokens.json (color.light, font.web, space, radius) 그대로. */
+/* 포셀 랜딩 */
 /* 글꼴: fonts/pretendard/ 공식 동적 서브셋(수정하지 않은 배포본, OFL). 페이지에 쓰인 글자 조각만 내려받는다. */
 
 :root {
