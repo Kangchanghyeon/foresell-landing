@@ -1,238 +1,161 @@
 <!doctype html>
-<html lang="ko">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>포셀 – AI 영업 후임</title>
-    <meta
-      name="description"
-      content="통화가 끝나면 정리하고, 다음 통화 전에 챙길 것을 먼저 알려 드리는 AI 영업 후임. 지금 준비하고 있습니다."
-    />
-    <meta property="og:title" content="포셀 – AI 영업 후임" />
-    <meta
-      property="og:description"
-      content="통화가 끝나면 정리하고, 다음 통화 전에 챙길 것을 먼저 알려 드리는 AI 영업 후임. 지금 준비하고 있습니다."
-    />
-    <meta property="og:locale" content="ko_KR" />
-    <meta name="theme-color" content="#F6F4EC" />
-    <link rel="stylesheet" href="fonts/pretendard/pretendardvariable-dynamic-subset.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <a class="skip" href="#features">본문으로 건너뛰기</a>
+<html lang="ko" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-type" content="software"><meta name="site-kind" content="software">
+<title>포셀 – 고객별 통화 정리 AI 서비스</title>
+<meta name="description" content="업무 통화를 고객별로 정리하고 다음 통화 전에 챙길 것을 먼저 알려 드리는 AI 서비스입니다.">
+<meta name="theme-color" content="#0F1418">
+<link rel="stylesheet" href="fonts/pretendard/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-users" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol><symbol id="i-audio-lines" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-audio-lines" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2 10v3" /> <path d="M6 6v11" /> <path d="M10 3v18" /> <path d="M14 8v7" /> <path d="M18 5v13" /> <path d="M22 10v3" /></symbol><symbol id="i-message-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-message-circle" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-phone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol><symbol id="i-message-square-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-message-square-text" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /> <path d="M13 8H7" /> <path d="M17 12H7" /></symbol><symbol id="i-calendar-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-calendar-plus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M8 2v4" /> <path d="M16 2v4" /> <path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8" /> <path d="M3 10h18" /> <path d="M16 19h6" /> <path d="M19 16v6" /></symbol><symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-settings" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" /> <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-plus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="M12 5v14" /></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-chevron-left" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m15 18-6-6 6-6" /></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-search" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></symbol><symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-mic" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <line x1="12" x2="12" y1="19" y2="22" /></symbol><symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-upload" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <polyline points="17 8 12 3 7 8" /> <line x1="12" x2="12" y1="3" y2="15" /></symbol><symbol id="i-rotate-cw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><svg class="lucide lucide-rotate-cw" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /> <path d="M21 3v5h-5" /></symbol></svg>
 
-    <header class="top wrap">
-      <a class="brand" href="#top" aria-label="포셀 맨 위로"
-        >포셀<span class="motto">한 수 먼저</span></a
-      >
-      <nav aria-label="페이지 안 이동">
-        <a href="#features">하는 일</a>
-        <a href="#agents">비서 소개</a>
-        <a href="#scenes">사용 장면</a>
-      </nav>
-    </header>
+<a class="skip" href="#features">본문으로 건너뛰기</a>
 
-    <main id="top">
-      <section class="hero wrap">
-        <p class="kicker">AI 영업 후임, 포셀</p>
-        <h1>영업 후임이 생긴다</h1>
-        <p class="lede">
-          통화가 끝나면 정리하고, 다음 통화 전에 챙길 것을 먼저 알려 드립니다. 지금 준비하고
-          있습니다.
-        </p>
-        <a class="more" href="#features">더 알아보기</a>
-      </section>
+<main>
+<section class="hero" aria-labelledby="hero-h">
+<header class="top wrap">
+  <span class="brand" aria-label="포셀 Foresell"><svg class="mark" viewBox="23 18 61 64" aria-hidden="true"><rect x="25" y="20" width="21" height="60" rx="10.5" fill="#ECEEE6"/><rect x="25" y="20" width="53" height="21" rx="10.5" fill="#ECEEE6"/><rect x="25" y="49" width="38" height="19" rx="9.5" fill="#ECEEE6"/><clipPath id="mk1"><rect x="25" y="20" width="53" height="21" rx="10.5"/></clipPath><rect x="60" y="18" width="22" height="25" fill="#B9C97C" clip-path="url(#mk1)"/></svg><span class="wm">Foresell</span><small>고객을 먼저 기억합니다</small></span>
+  <nav aria-label="페이지 안 이동"><a href="#features">하는 일</a><a href="#agents">영업 파트너</a><a href="#scenes">사용 장면</a></nav>
+</header>
+ <div class="scene">
+  <div class="duo" role="img" aria-label="데스크톱 앱과 아이폰 앱 두 화면. 데스크톱에는 오늘 챙길 고객과 통화 전사가 있고, 아이폰 고객 카드에는 영업 파트너 콜리가 정리한 약속과 빈칸이, 아이폰 콜리 대화에는 사용자 말투로 쓴 문자 초안과 보내기 전 확인 버튼이 있습니다.">
+   <div class="app" aria-hidden="true">
+    <div class="chrome"><i></i><i></i><i></i><span>포셀 · 데스크톱</span></div>
+    <div class="cols">
+    <nav class="rail" aria-hidden="true"><span class="on"><svg class="ri" aria-hidden="true"><use href="#i-sun"/></svg>오늘</span><span><svg class="ri" aria-hidden="true"><use href="#i-users"/></svg>고객</span><span><svg class="ri" aria-hidden="true"><use href="#i-audio-lines"/></svg>통화</span><span><svg class="ri" aria-hidden="true"><use href="#i-message-circle"/></svg>대화</span></nav>
+    <div class="col side">
+     <span class="h">오늘 챙길 고객</span>
+     <span class="cu sel">박서연 주무관<small>가람시청 · 정리 중</small></span>
+     <span class="cu">정우진 대리<small>한결정밀 · 내일</small></span>
+     <span class="cu">이수아 고객님<small>보험 만기 12/9</small></span>
+     <span class="cu">최민호 고객님<small>시승 뒤 연락</small></span>
+     <span class="cu">김지훈 실장<small>새봄빌딩 · 12/11 방문</small></span>
+    </div>
+    <div class="col mid">
+     <div class="bar"><strong>박서연 주무관 통화 녹음</strong><span class="n">12/07 · 4분 12초</span></div>
+     <div class="bar wave"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+     <div class="body">
+      <p class="ln"><span class="t n">03:30</span><span class="who">나</span><span>지난번 말씀하신 건 정리해서 왔습니다.</span></p>
+      <p class="ln" data-s="1"><span class="t n">03:41</span><span class="who">고객</span><span data-hot="3"><u>인증서 사본</u>은 메일로 먼저 받을 수 있을까요?</span></p>
+      <p class="ln" data-s="1"><span class="t n">03:48</span><span class="who">나</span><span data-hot="3">네, <u>오늘 보내 드리겠습니다.</u></span></p>
+      <p class="ln" data-s="2"><span class="t n">03:55</span><span class="who">고객</span><span data-hot="3"><u>팀장님 일정은 이번 주 안에</u> 알려 드릴게요.</span></p>
+      <p class="ln" data-s="2"><span class="t n">04:06</span><span class="who">고객</span><span data-hot="4">예산은 <u>아직 정해지지 않았어요.</u></span></p>
+     </div>
+    </div>
+    </div>
+   </div>
+   <div class="iphone back" aria-hidden="true">
+    <div class="scr">
+     <div class="sb"><span class="n">9:42</span><span class="island"></span><span class="sig"><i></i><i></i><i></i><b></b></span></div>
+     <div class="nav"><span class="back"><svg class="lic" aria-hidden="true"><use href="#i-chevron-left"/></svg></span><strong>박서연 주무관</strong><span class="end">가람시청</span></div>
+     <div class="ahead"><span class="c3d sm has"><picture><source srcset="img/colly-idle@96.webp" media="(prefers-reduced-motion: no-preference)"><img src="img/colly-idle@96.png" width="32" height="32" alt=""></picture></span><span class="who2"><strong>콜리</strong><span class="pill" data-at="3" data-l1="녹음 받음" data-l2="정리 중" data-l3="정리함 · 12초"><i class="dot"></i><span>녹음 받음</span></span></span></div>
+     <div class="steps">
+      <div class="step" data-s="3"><span class="ic">✓</span><span><b>약속 2건</b><br>인증서 사본 보내기 <em>오늘</em><br>팀장님 일정 회신 <em>이번 주</em></span></div>
+      <div class="step" data-s="4"><span class="ic">✓</span><span><b>예산·시기</b> <span class="tg c"><i></i>고객이 말함</span><br>아직 정하지 않음</span></div>
+      <div class="step" data-s="5"><span class="ic">✓</span><span><b>고객 카드에 남김</b><br><span class="src n">근거 03:41–04:06</span></span></div>
+     </div>
+     <div class="tabs"><span><svg class="ti" aria-hidden="true"><use href="#i-sun"/></svg>오늘</span><span class="on"><svg class="ti" aria-hidden="true"><use href="#i-users"/></svg>고객</span><span><svg class="ti" aria-hidden="true"><use href="#i-audio-lines"/></svg>통화</span><span><svg class="ti" aria-hidden="true"><use href="#i-message-circle"/></svg>대화</span></div>
+    </div>
+   </div>
+   <div class="iphone front" aria-hidden="true">
+    <div class="scr">
+     <div class="sb"><span class="n">9:42</span><span class="island"></span><span class="sig"><i></i><i></i><i></i><b></b></span></div>
+     <div class="nav"><span class="c3d sm has"><picture><source srcset="img/colly-idle@96.webp" media="(prefers-reduced-motion: no-preference)"><img src="img/colly-idle@96.png" width="32" height="32" alt=""></picture></span><strong>콜리</strong><span class="end">박서연 주무관</span></div>
+     <div class="chat">
+      <span class="bub ai">박서연 주무관 통화를 정리했어요. 약속 2건을 카드에 남겼고, 예산은 아직 정하지 않았대요.</span>
+      <span class="bub me" data-s="5">인증서 보내면서 팀장님 일정 다시 여쭙는 문자 써 줘</span>
+      <div class="bub ai draftbox" data-s="6"><span class="lab">문자 초안 · 내 말투</span><span class="draft">주무관님, 새봄솔루션 김도윤입니다. 말씀하신 인증서 사본 보내 드립니다. 팀장님 일정 알려 주시면 맞춰 찾아뵙겠습니다.</span><span class="acts"><span class="ok">보내기 전 확인</span><span class="ok ghost">고치기</span></span></div>
+     </div>
+     <div class="tabs"><span><svg class="ti" aria-hidden="true"><use href="#i-sun"/></svg>오늘</span><span><svg class="ti" aria-hidden="true"><use href="#i-users"/></svg>고객</span><span><svg class="ti" aria-hidden="true"><use href="#i-audio-lines"/></svg>통화</span><span class="on"><svg class="ti" aria-hidden="true"><use href="#i-message-circle"/></svg>대화</span></div>
+    </div>
+   </div>
+  </div>
+  <div class="copy" data-edge-free>
+   <div class="hl"><p class="kicker">고객별 통화 정리 AI 서비스, 포셀</p><h1 id="hero-h">지난 통화를 기억하는<br>영업 파트너가 생깁니다</h1></div>
+   <div class="aside"><p>통화가 끝나면 포셀이 요약과 약속을 고객별로 정리합니다. 다시 전화하기 전에는 챙길 것을 먼저 알려 드립니다.</p><div class="btns"><a class="btn" href="#features">하는 일 보기</a></div></div>
+  </div>
+ </div>
+</section>
 
-      <section id="features" class="features" aria-labelledby="features-h">
-        <div class="wrap problem">
-          <h2 id="features-h">통화는 하루 종일 하는데, 정리할 시간은 없습니다.</h2>
-          <p>
-            지난 통화에서 무엇을 약속했는지, 고객이 무엇을 물었는지 기억에만 기대고 계시지는
-            않습니까?
-          </p>
-        </div>
+<section id="features" class="sec" aria-labelledby="features-h">
+ <div class="wrap">
+  <div class="head"><h2 id="features-h">통화가 많은 날일수록<br>남는 기록은 적습니다</h2><p>통화를 마치면 바로 다음 전화가 옵니다. 고객이 무엇을 물었는지, 언제까지 무엇을 보내기로 했는지는 메모 앱과 기억 속에 흩어집니다.</p></div>
+  <div class="cards frame">
+   <div class="cell card"><div class="stage bfstage"><div class="bfphone" aria-hidden="true"><div class="scr">
+     <div class="sb"><span class="n">9:42</span><span class="island"></span><span class="sig"><i></i><i></i><i></i><b></b></span></div>
+     <div class="nav"><span class="back"><svg class="lic" aria-hidden="true"><use href="#i-chevron-left"/></svg></span><strong>박서연 주무관</strong><span class="end">가람시청</span></div>
+     <div class="bf">
+      <p class="bt">박서연 주무관께<br>전화하기 전에</p>
+      <p class="bs">가람시청 정보화팀 · 마지막 통화 12/07</p>
+      <div class="pc"><span class="c3d sm has"><picture><source srcset="img/colly-alert@96.webp" media="(prefers-reduced-motion: no-preference)"><img src="img/colly-alert-still@96.png" width="32" height="32" alt=""></picture></span><div><p class="pn"><b>콜리</b> <span class="tg w">주의</span></p><p>팀장님 일정 회신이 12/4로 지났어요. 인증서 사본과 함께 다시 여쭤보면 좋겠어요.</p></div></div>
+      <p class="bl">오늘 목표 <span class="tg c"><i></i>고객이 말함</span></p>
+      <p class="bg">팀장님 인사 날짜 정하기</p>
+      <p class="bl">남은 약속</p>
+      <div class="pr"><p class="pk">고객 약속 <em>12/4 지남</em></p><p class="pv">팀장님 일정 회신</p><span class="ev n">근거 11/25 통화 01:37</span></div>
+      <p class="bl">물어볼 것</p>
+      <div class="pr"><p class="pv">예산 금액</p><span class="tg z">기록 없음</span></div>
+     </div>
+    </div></div></div>
+    <div class="txt"><h3>통화 전 브리핑</h3><p class="s">다시 전화하기 전에 한 장으로 봅니다</p><p>지난 통화 내용, 고객이 물은 것, 아직 답하지 못한 것을 통화 전에 정리해 드립니다. 고객이 같은 말을 두 번 하지 않아도 됩니다.</p></div></div>
+   <div class="cell card"><div class="stage"><div class="frag ui" data-ui aria-hidden="true">
+     <span class="ft">박서연 주무관</span>
+     <span class="lab">가람시청 정보화팀 · 통화 2번</span>
+     <div class="line"><span>인증서 사본 보내기</span><em>보낸 기록 없음</em></div>
+     <div class="line"><span>팀장님 인사 자리</span><span class="cap n">12/14 주</span></div>
+     <div class="line"><span>팀장 보고용 자료</span><span class="cap n">12/31</span></div>
+    </div></div>
+    <div class="txt"><h3>고객 카드</h3><p class="s">통화 기록이 고객별로 쌓입니다</p><p>통화가 끝나면 요약과 약속이 그 고객의 카드에 남습니다. "금요일까지 견적 보내기" 같은 약속은 기한이 있는 할 일이 되고 전날 알려 드립니다.</p></div></div>
+   <div class="cell card"><div class="stage"><div class="frag ui" data-ui aria-hidden="true">
+     <span class="bubble">인증서 보내면서 팀장님 일정 다시 여쭙는 문자 써 줘</span>
+     <span class="lab">고객에게 나가는 글 · 내 말투</span>
+     <span class="draft">주무관님, 새봄솔루션 김도윤입니다. 말씀하신 인증서 사본 보내 드립니다.</span>
+     <span class="ok">보내기 전 확인</span>
+    </div></div>
+    <div class="txt"><h3>대화</h3><p class="s">물어보면 그 고객의 기록을 보고 답합니다</p><p>내일 통화할 스크립트나 "비싸다"는 말에 답할 문장을 부탁하시면 근거가 된 통화를 함께 보여 드립니다.</p></div></div>
+  </div>
+  <p class="trust"><i></i>포셀은 기록에 없는 내용을 채워 넣지 않고 빈칸으로 둡니다. 고객에게 나가는 문자와 메일은 직접 확인하신 뒤에 보냅니다.</p>
+ </div>
+</section>
 
-        <div class="wrap">
-          <div class="band" role="list">
-            <figure role="listitem">
-              <img
-                src="img/screen-briefing.png"
-                width="393"
-                height="852"
-                alt="통화 전 브리핑 화면. 박서연 주무관께 전화하기 전에 오늘 목표, 남은 약속, 지난 대화, 물어볼 것이 정리되어 있습니다."
-              />
-            </figure>
-            <figure role="listitem">
-              <img
-                src="img/screen-card.png"
-                width="393"
-                height="852"
-                alt="고객 카드 화면. 할 일, 사람, 통화 기록이 고객 한 명 단위로 모여 있고, 지난 약속은 강조 표시됩니다."
-              />
-            </figure>
-            <figure role="listitem">
-              <img
-                src="img/screen-chata.png"
-                width="393"
-                height="852"
-                alt="대화 화면. 비서가 사용자 말투로 쓴 문자 초안과 근거를 보여 주고, 보내기 전 확인 버튼이 있습니다."
-              />
-            </figure>
-          </div>
-          <p class="note">화면 속 고객과 회사는 가상 예시입니다.</p>
+<section id="agents" class="sec alt" aria-labelledby="agents-h">
+ <div class="wrap">
+  <div class="head"><h2 id="agents-h">영업 방식에 맞춰<br>파트너를 고를 수 있습니다</h2><p>견적을 보낸 A사가 사흘째 답이 없을 때 네 파트너는 이렇게 말합니다.</p></div>
+  <ul class="four">
+   <li class="card"><div class="slot has"><picture><source srcset="img/dilly-idle@500.webp" media="(prefers-reduced-motion: no-preference)"><img src="img/dilly-v2-500.png" width="250" height="250" alt="클립보드 모양 3D 캐릭터 딜리"></picture></div><h3>딜리 <small>추진형</small></h3><p class="s">계약까지 남은 다음 단계를 짚습니다.</p><p class="q">"A사 담당자가 이번 주 안에 답을 주겠다고 했어요. 오늘 오전에 먼저 전화해서 다음 단계를 정해요."</p></li>
+   <li class="card"><div class="slot has"><picture><source srcset="img/colly-idle@500.webp" media="(prefers-reduced-motion: no-preference)"><img src="img/colly-v4-500.png" width="250" height="250" alt="전화기 모양 3D 캐릭터 콜리"></picture></div><h3>콜리 <small>부지런형</small></h3><p class="s">연락할 사람과 지킬 약속을 챙깁니다.</p><p class="q">"A사에 견적을 보낸 지 사흘 됐어요. 안부 문자 초안을 써 두었으니 확인해 주시면 보낼게요."</p></li>
+   <li class="card"><div class="slot has"><picture><source srcset="img/pallo-idle@500.webp" media="(prefers-reduced-motion: no-preference)"><img src="img/pallo-v3-500.png" width="250" height="250" alt="탁상 달력 모양 3D 캐릭터 팔로"></picture></div><h3>팔로 <small>꼼꼼형</small></h3><p class="s">근거와 비어 있는 정보를 먼저 보여 드립니다.</p><p class="q">"A사 결재자와 예산 시기는 아직 기록에 없어요. 다음 통화에서 이 두 가지를 여쭤보면 좋겠어요."</p></li>
+   <li class="card"><div class="slot has"><picture><source srcset="img/casey-idle@500.webp" media="(prefers-reduced-motion: no-preference)"><img src="img/casey-v1-500.png" width="250" height="250" alt="펼친 책 모양 3D 캐릭터 케이시"></picture></div><h3>케이시 <small>스토리텔러형</small></h3><p class="s">설득에 쓸 이야기와 예상 반론을 준비합니다.</p><p class="q">"지난 통화에서 가격이 부담된다고 하셨어요. 비슷한 회사의 도입 사례로 이야기를 시작해 볼까요? 회사 사례 자료가 없어서 그 부분은 비워 두었어요."</p></li>
+  </ul>
+  <p class="trust"><i></i>넷 모두 기록에 있는 내용만 말하고 보내기 전에는 먼저 묻습니다. 파트너는 처음 시작할 때 고르고 설정에서 언제든 바꿀 수 있습니다.</p>
+ </div>
+</section>
 
-          <div class="three">
-            <div>
-              <h3>통화 전 브리핑</h3>
-              <p class="strong">다시 걸기 전에, 한 장으로.</p>
-              <p>지난 대화, 고객이 물은 것, 아직 답하지 못한 것을 통화 전에 보여 드립니다.</p>
-            </div>
-            <div>
-              <h3>고객 카드</h3>
-              <p class="strong">통화 한 건이 아니라 고객 한 명.</p>
-              <p>
-                통화가 끝나면 요약, 약속, 보낼 것이 고객 카드에 쌓이고, 약속은 기한이 있는 할 일이
-                됩니다.
-              </p>
-            </div>
-            <div>
-              <h3>대화</h3>
-              <p class="strong">물으면, 그 고객의 기록으로 답합니다.</p>
-              <p>
-                "내일 통화할 스크립트를 써 줘", "비싸다고 하면 어떻게 답하지?"처럼 물으시면 근거와
-                함께 답합니다.
-              </p>
-            </div>
-          </div>
+<section id="scenes" class="sec" aria-labelledby="scenes-h">
+ <div class="wrap">
+  <div class="head"><h2 id="scenes-h">영업 방식이 달라도<br>포셀은 이렇게 씁니다</h2><p>장면은 모두 가상 예시입니다.</p></div>
+  <div class="scenes">
+   <div class="sc card"><h3>B2B 솔루션 영업</h3><p>미팅 끝에 "견적은 금요일까지 보내 드리겠습니다"라고 말했습니다. 이 약속은 고객 카드에 할 일로 남습니다. 목요일에는 알림이 옵니다.</p><div class="ui mini" data-ui aria-hidden="true"><span class="chip">할 일 · 견적 보내기 <em>금요일</em></span></div></div>
+   <div class="sc card"><h3>B2B 장비 영업</h3><p>구매 담당자와 세 번째 통화를 앞두고 있습니다. 브리핑에는 지난번에 받은 질문, 아직 확인하지 못한 결재자와 예산 시기가 정리돼 있습니다.</p><div class="ui mini" data-ui aria-hidden="true"><span class="chip q">빈칸 · 결재자, 예산 시기</span></div></div>
+   <div class="sc card"><h3>보험 영업</h3><p>갱신 고객이 몰린 달입니다. 아침마다 오늘 연락할 고객과 고객별 지난 통화 요약을 받습니다.</p><div class="ui mini" data-ui aria-hidden="true"><span class="chip">오늘 연락 · 3명</span></div></div>
+   <div class="sc card"><h3>부동산 영업</h3><p>오후에 문의 전화가 연달아 옵니다. 통화마다 손님이 원하는 조건과 방문 약속이 정리됩니다. 안내 문자는 초안을 확인한 뒤 보냅니다.</p><div class="ui mini" data-ui aria-hidden="true"><span class="chip">안내 문자 · 보내기 전 확인</span></div></div>
+   <div class="sc card"><h3>자동차 딜러</h3><p>시승을 마친 고객이 "생각해 보겠다"고 했습니다. 고객이 물은 옵션과 다시 연락할 날짜가 남습니다. 다음 통화 전 브리핑에 이 두 가지가 먼저 올라옵니다.</p><div class="ui mini" data-ui aria-hidden="true"><span class="chip">다음 연락 · 옵션 비교 준비</span></div></div>
+  </div>
+ </div>
+</section>
+</main>
 
-          <p class="trust">
-            기록에 없는 것은 지어내지 않습니다. 고객에게 보내는 문자와 메일은 확인하신 뒤에만
-            나갑니다.
-          </p>
-        </div>
-      </section>
-
-      <section id="agents" class="wrap agents" aria-labelledby="agents-h">
-        <h2 id="agents-h">내 영업 방식에 맞는 비서를 고르십시오</h2>
-        <p class="situation">같은 상황, 네 가지 말. 견적을 보낸 A사가 사흘째 답이 없습니다.</p>
-        <ul class="four">
-          <li>
-            <div class="char" aria-hidden="true">
-              <svg viewBox="0 0 64 64">
-                <rect x="12" y="16" width="40" height="36" rx="3" />
-                <path d="M12 26h40M22 10v10M42 10v10" />
-                <path d="M22 36h6M34 36h6M22 44h6" />
-              </svg>
-            </div>
-            <h3>딜리</h3>
-            <p class="strong">계약까지 남은 한 걸음을 짚습니다.</p>
-            <blockquote>
-              "A사는 이번 주가 고비입니다. 오늘 오전에 전화해 다음 단계를 정하시지요."
-            </blockquote>
-          </li>
-          <li>
-            <div class="char" aria-hidden="true">
-              <svg viewBox="0 0 64 64">
-                <rect x="16" y="10" width="34" height="44" rx="3" />
-                <path d="M16 10v44M24 22h18M24 30h18M24 38h12" />
-                <path d="M11 18h6M11 28h6M11 38h6M11 48h6" />
-              </svg>
-            </div>
-            <h3>콜리</h3>
-            <p class="strong">연락할 분과 지킬 약속을 먼저 챙깁니다.</p>
-            <blockquote>
-              "A사에 견적을 보낸 지 사흘째입니다. 안부 문자 초안을 준비해 두었습니다. 보내기 전에
-              확인해 주십시오."
-            </blockquote>
-          </li>
-          <li>
-            <div class="char" aria-hidden="true">
-              <svg viewBox="0 0 64 64">
-                <rect x="14" y="12" width="36" height="44" rx="3" />
-                <rect x="24" y="8" width="16" height="8" rx="2" />
-                <path d="M21 28l3 3 5-6M33 29h10M21 41l3 3 5-6M33 42h10" />
-              </svg>
-            </div>
-            <h3>팔로</h3>
-            <p class="strong">근거와 빈칸부터 보여 드립니다.</p>
-            <blockquote>
-              "A사의 결재자와 예산 시기는 아직 기록에 없습니다. 다음 통화에서 이 두 가지를 여쭤
-              보시지요."
-            </blockquote>
-          </li>
-          <li>
-            <div class="char" aria-hidden="true">
-              <svg viewBox="0 0 64 64">
-                <path d="M32 18c-6-4-14-5-22-4v36c8-1 16 0 22 4 6-4 14-5 22-4V14c-8-1-16 0-22 4z" />
-                <path d="M32 18v36M16 24h10M16 32h10M38 24h10M38 32h10" />
-              </svg>
-            </div>
-            <h3>케이시</h3>
-            <p class="strong">통할 이야기와 예상 반론을 먼저 준비합니다.</p>
-            <blockquote>
-              "지난 통화에서 가격 부담을 말씀하셨습니다. 비슷한 회사의 도입 사례로 시작해 보시지요.
-              사례 자료가 없으면 빈칸으로 두었습니다."
-            </blockquote>
-          </li>
-        </ul>
-        <p class="common">
-          네 비서 모두 기록에 있는 것만 말하고, 보내기 전에 반드시 여쭙니다. 언제든 바꾸실 수
-          있습니다.
-        </p>
-      </section>
-
-      <section id="scenes" class="wrap scenes" aria-labelledby="scenes-h">
-        <h2 id="scenes-h">이런 날, 포셀이 곁에 있습니다</h2>
-        <dl>
-          <div>
-            <dt>B2B 솔루션 영업</dt>
-            <dd>
-              미팅이 끝나고 "견적은 금요일까지 보내 드리겠습니다". 그 약속이 고객 카드에 할 일로
-              남고, 전날 알림이 옵니다.
-            </dd>
-          </div>
-          <div>
-            <dt>B2B 장비 영업</dt>
-            <dd>
-              담당자와 세 번째 통화. 다시 걸기 전에 브리핑이 지난번 질문, 아직 모르는 결재자와 예산
-              시기를 짚어 줍니다.
-            </dd>
-          </div>
-          <div>
-            <dt>보험 영업</dt>
-            <dd>갱신이 몰린 달. 오늘 연락드릴 고객과 지난 통화 요약을 아침에 받아 봅니다.</dd>
-          </div>
-          <div>
-            <dt>부동산 영업</dt>
-            <dd>
-              문의 전화가 몰린 오후. 통화마다 원하는 조건과 방문 약속이 정리되고, 안내 문자 초안은
-              확인 후 보냅니다.
-            </dd>
-          </div>
-          <div>
-            <dt>자동차 딜러</dt>
-            <dd>
-              시승을 마친 고객이 "생각해 보겠다"고 한 날. 고객이 물은 옵션과 다음 연락 시점이 남고,
-              다음 통화 전에 챙길 것을 알려 줍니다.
-            </dd>
-          </div>
-        </dl>
-        <p class="note">장면은 모두 가상 예시입니다.</p>
-      </section>
-
-      <section class="wrap closing" aria-label="마무리">
-        <p class="big">통화는 직접, 정리와 준비는 후임이.</p>
-        <p>포셀을 준비하고 있습니다.</p>
-      </section>
-    </main>
-
-    <footer class="foot">
-      <div class="wrap">
-        <span>포셀(Foresell) <span class="motto">한 수 먼저</span></span>
-        <span class="mail"
-          >문의 <a href="mailto:hello@foresellai.com">hello@foresellai.com</a></span
-        >
-      </div>
-    </footer>
-  </body>
+<footer class="closing">
+ <div class="wrap">
+  <p class="big">통화는 직접 하시고,<br>정리와 준비는 포셀이 맡습니다.</p>
+  <p class="sub">포셀은 지금 만들고 있습니다.</p>
+  <div class="foot"><span class="brand sm" aria-label="포셀 Foresell"><svg class="mark" viewBox="23 18 61 64" aria-hidden="true"><rect x="25" y="20" width="21" height="60" rx="10.5" fill="#ECEEE6"/><rect x="25" y="20" width="53" height="21" rx="10.5" fill="#ECEEE6"/><rect x="25" y="49" width="38" height="19" rx="9.5" fill="#ECEEE6"/><clipPath id="mk2"><rect x="25" y="20" width="53" height="21" rx="10.5"/></clipPath><rect x="60" y="18" width="22" height="25" fill="#B9C97C" clip-path="url(#mk2)"/></svg><span class="wm">Foresell</span><small>고객을 먼저 기억합니다</small></span><span>문의 <a href="mailto:hello@foresellai.com">hello@foresellai.com</a></span></div>
+ </div>
+</footer>
+<script src="js/steps.js"></script>
+<script src="js/partners.js"></script>
+</body>
 </html>
