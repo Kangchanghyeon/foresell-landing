@@ -217,3 +217,7 @@ mark{background:var(--hl);color:var(--ink);padding:0 4px;border-radius:3px}
 .brand.sm .mark{width:18px;height:19px}.brand.sm .wm{font-size:15px}.brand.sm small{display:inline}
 .iphone.back{right:362px}
 @media (min-width:1101px) and (max-width:1399px){.ln{font-size:16px;line-height:24px;padding:6px 0;gap:10px}.ln .t,.ln .who{line-height:24px}.mid .body .ln:nth-child(n+5){display:none}}
+
+.ci{flex:none;margin:0 12px 10px;display:flex;align-items:center;gap:6px;height:40px;border-radius:20px;border:1px solid var(--line);background:var(--surface);padding:0 4px}.ca,.cm{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center}.ca{background:var(--surface2);color:var(--muted)}.cm{color:var(--accent)}.ca .lic,.cm .lic{width:16px;height:16px}.cp{flex:1;min-width:0;font-size:12px;color:var(--unk);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.foot .fl{display:flex;flex-direction:column;gap:8px}.foot .cr{margin:0;font-size:13px;line-height:18px;color:#9AA39C}
