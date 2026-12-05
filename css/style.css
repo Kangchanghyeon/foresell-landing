@@ -221,3 +221,16 @@ mark{background:var(--hl);color:var(--ink);padding:0 4px;border-radius:3px}
 .ci{flex:none;margin:0 12px 10px;display:flex;align-items:center;gap:6px;height:40px;border-radius:20px;border:1px solid var(--line);background:var(--surface);padding:0 4px}.ca,.cm{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center}.ca{background:var(--surface2);color:var(--muted)}.cm{color:var(--accent)}.ca .lic,.cm .lic{width:16px;height:16px}.cp{flex:1;min-width:0;font-size:12px;color:var(--unk);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 .foot .fl{display:flex;flex-direction:column;gap:8px}.foot .cr{margin:0;font-size:13px;line-height:18px;color:#9AA39C}
+
+.head{align-items:last baseline}
+@property --in{syntax:"<length>";inherits:true;initial-value:0px}
+@media (min-width:1101px){
+.duo{--in:max(24px,calc(max(20px,(100vw - 24px - 1136px)/2) - 84px))}
+.app{left:var(--in);right:calc(480px - var(--in))}.mid .body{padding-right:calc(148px + 2 * var(--in))}.iphone.front{right:var(--in)}.iphone.back{right:calc(var(--in) + 314px)}
+}
+@media (min-width:761px){.copy .aside{margin-bottom:15px}}
+.tabs.t5 span{flex:1;white-space:nowrap}
+@media (min-width:1101px){.rail{padding-left:8px}}
+@media (min-width:1400px){.ln{font-size:18px;line-height:27px;padding:7px 0}.ln .t,.ln .who{line-height:27px}}
+@media (min-width:1101px){.mid .bar{flex-wrap:wrap;row-gap:2px;padding-right:calc(148px + 2 * var(--in))}}
+@media (min-width:1101px){.mid .bar.wave{flex-wrap:nowrap;overflow:hidden}}
