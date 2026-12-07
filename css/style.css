@@ -137,7 +137,6 @@ mark{background:var(--hl);color:var(--ink);padding:0 4px;border-radius:3px}
 .four .q{margin-top:6px;padding-top:12px;border-top:1px solid var(--line);font-size:15px;line-height:25px;color:var(--body)}
 .scenes{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
 .sc{grid-column:span 2;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px 26px 24px;display:flex;flex-direction:column;gap:12px}
-.sc:nth-child(4),.sc:nth-child(5){grid-column:span 3}
 .sc h3{font-size:20px;line-height:28px;font-weight:600}
 .sc p{font-size:16px;line-height:27px;color:var(--body);flex:1}
 .mini{padding:10px;border-radius:12px;background:var(--stage);border:1px solid var(--line)}
@@ -162,7 +161,7 @@ mark{background:var(--hl);color:var(--ink);padding:0 4px;border-radius:3px}
  .head{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.head h2{font-size:30px;line-height:38px}
  .cards,.four{grid-template-columns:1fr}.cell{border-left:0;border-top:1px solid var(--line)}.cell:first-child{border-top:0}
  .stage{height:auto;padding:20px 20px 0}.frag{height:auto;padding-bottom:18px}
- .scenes{grid-template-columns:1fr}.sc,.sc:nth-child(4),.sc:nth-child(5){grid-column:auto}
+ .scenes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -20px;padding:0 20px 10px;scroll-padding:0 20px;scrollbar-width:none}.scenes::-webkit-scrollbar{display:none}.sc{flex:0 0 82%;scroll-snap-align:start}
  .closing{height:auto;padding-top:96px}.closing .big{font-size:36px;line-height:44px}.foot{margin-top:80px}
 }
 .slot.has{border:0;padding:0;overflow:hidden}.slot.has img{width:100%;height:100%;object-fit:contain}
@@ -258,3 +257,4 @@ html[lang=en] .ok{white-space:nowrap;padding:0 12px;font-size:13px}
 html[lang=en] .tabs span{font-size:10px;letter-spacing:-.01em}
 @media (max-width:760px){html[lang=en] h1{font-size:38px;line-height:44px}}
 html[lang=en] .task h3{padding-right:10px;box-sizing:border-box}
+@media (min-width:761px) and (max-width:1100px){.sc{grid-column:span 3}}
