@@ -306,3 +306,11 @@ html[lang=en] #hero-h{font-size:min(58px,calc((min(100vw,1176px) - 40px) * .049)
 .top .wm,.top nav a{white-space:nowrap}
 @media (max-width:860px){.brand small{display:none}}
 @media (min-width:761px) and (max-width:1100px){.head h2{font-size:min(46px,calc((100vw - 55px) * .052));line-height:1.26}html[lang=en] .head h2{font-size:min(46px,calc((100vw - 55px) * .046))}html[lang=en] #hero-h{font-size:calc((100vw - 55px) * .049)}}
+@media (min-width:1101px){.head p{text-wrap:pretty}}
+@media (min-width:1200px){html[lang=ko] #features .head h2{white-space:nowrap;font-size:38px;line-height:50px}}
+@media (min-width:761px){.ex-c{top:18px;right:max(24px,calc(max(20px,(100vw - 24px - 1136px)/2) - 84px))}}
+@media (min-width:1101px){#features .ex-b{float:right;margin-top:12px}#features .trust{margin-top:12px}#assistant .head h2{grid-column:1/span 6}#assistant .head p{grid-column:7/span 6;margin-left:24px}}
+@media (min-width:1101px){#agents .head h2{grid-column:1/span 6}#agents .head p{grid-column:7/span 6}}
+@media (min-width:1101px){.head.one{align-items:last baseline}}
+@media (min-width:1101px){.head br.mo{display:none}}
+@media (max-width:1100px){.head br.pc{display:none}}
