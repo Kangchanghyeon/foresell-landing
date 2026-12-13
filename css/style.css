@@ -213,17 +213,15 @@ mark{background:var(--hl);color:var(--ink);padding:0 4px;border-radius:3px}
 @media (min-width:1400px){.ln{font-size:18px;line-height:27px;padding:7px 0}.ln .t,.ln .who{line-height:27px}}
 @media (min-width:1101px){.mid .bar{flex-wrap:wrap;row-gap:2px;padding-right:calc(148px + 2 * var(--in))}}
 @media (min-width:1101px){.mid .bar.wave{flex-wrap:nowrap;overflow:hidden}}
-@media (max-width:760px){#assistant .head h2{font-size:26px;line-height:34px}}
 .scene::before{display:none}
 .kicker{color:var(--body);font-weight:500;font-size:16px}
 .btn{border-radius:12px}
 .trust{color:var(--muted);font-size:15px}
-#assistant .head h2{font-size:30px;line-height:40px}
 .tasks{display:grid;grid-template-columns:1fr 1fr;column-gap:72px;border:0;border-radius:0;background:none;overflow:visible}
 .task{display:flex;flex-direction:row;align-items:baseline;gap:0;padding:18px 0;border:0;border-top:1px solid var(--line)}
 .task:nth-child(n){border-right:0;border-bottom:0}
 .task:nth-child(n+7){border-bottom:1px solid var(--line)}
-.task .ti{color:var(--accent);display:flex;align-items:center;justify-content:center;width:auto;height:auto;background:none;margin:0 14px 0 0;align-self:center;border-radius:0}
+.task .ti{color:var(--accent);display:flex;align-items:center;justify-content:center;width:auto;height:24px;flex:none;background:none;margin:0 14px 0 0;align-self:flex-start;border-radius:0}
 .task h3{font-weight:700;letter-spacing:-.01em;flex:none;width:150px;font-size:17px;line-height:24px;display:block}
 .task p{color:var(--body);margin:0;flex:1;font-size:15px;line-height:24px}
 @media (max-width:760px){.tasks{grid-template-columns:1fr}.task:nth-child(n){border-bottom:0}.task:last-child{border-bottom:1px solid var(--line)}.task{flex-wrap:nowrap;padding:16px 0}.task h3{width:116px;min-height:0}.task p{flex-basis:auto;padding-left:0}}
@@ -307,10 +305,23 @@ html[lang=en] #hero-h{font-size:min(58px,calc((min(100vw,1176px) - 40px) * .049)
 @media (max-width:860px){.brand small{display:none}}
 @media (min-width:761px) and (max-width:1100px){.head h2{font-size:min(46px,calc((100vw - 55px) * .052));line-height:1.26}html[lang=en] .head h2{font-size:min(46px,calc((100vw - 55px) * .046))}html[lang=en] #hero-h{font-size:calc((100vw - 55px) * .049)}}
 @media (min-width:1101px){.head p{text-wrap:pretty}}
-@media (min-width:1200px){html[lang=ko] #features .head h2{white-space:nowrap;font-size:38px;line-height:50px}}
 @media (min-width:761px){.ex-c{top:18px;right:max(24px,calc(max(20px,(100vw - 24px - 1136px)/2) - 84px))}}
 @media (min-width:1101px){#features .ex-b{float:right;margin-top:12px}#features .trust{margin-top:12px}#assistant .head h2{grid-column:1/span 6}#assistant .head p{grid-column:7/span 6;margin-left:24px}}
 @media (min-width:1101px){#agents .head h2{grid-column:1/span 6}#agents .head p{grid-column:7/span 6}}
 @media (min-width:1101px){.head.one{align-items:last baseline}}
 @media (min-width:1101px){.head br.mo{display:none}}
 @media (max-width:1100px){.head br.pc{display:none}}
+.ww{display:inline-block;white-space:nowrap}
+.wv-on .wv{display:inline-block;opacity:0;transform:translateY(.3em)}
+.wv-on.wv-go .wv{animation:wvin .72s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * 30ms)}
+@keyframes wvin{0%{opacity:0;transform:translateY(.3em)}55%{opacity:1;transform:translateY(-.05em)}100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.wv-on .wv{opacity:1;transform:none;animation:none}}
+.iphone .tabs,.bfphone .tabs{margin:0 8px 14px;padding:5px 4px;border:1px solid rgba(255,255,255,.06);border-top:1px solid rgba(255,255,255,.06);border-radius:24px;background:rgba(27,36,43,.92);box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.iphone .tabs span,.bfphone .tabs span{padding:5px 0 4px;border-radius:18px}
+.iphone .tabs .on,.bfphone .tabs .on{background:rgba(185,201,124,.14)}
+.iphone .steps{min-height:0;overflow:hidden}
+.iphone .bub.ai:not(.draftbox){background:none;border:0;padding:0 2px;border-radius:0}
+.chipr{flex:none;display:flex;gap:6px;margin:0 12px 8px;overflow:hidden;white-space:nowrap}
+.chipr span{flex:none;font-size:11px;line-height:14px;font-weight:600;color:var(--body);background:var(--stage);border:1px solid var(--line);border-radius:99px;padding:6px 10px}
+.task .lic:has(use[href="#i-search"]){transform:translate(1px,1px)}
+.task .lic:has(use[href="#i-map-pin"]){transform:translateY(1px)}
